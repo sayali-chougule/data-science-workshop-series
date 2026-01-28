@@ -12,3 +12,4 @@ SQL basics, and applied data science workflows.
 - Conducted live sessions and webinars for students
 - Created hands-on notebooks, datasets, and demos
 - Answered student questions and guided discussions
+- Helped students with their assignment
